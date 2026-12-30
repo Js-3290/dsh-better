@@ -1,7 +1,7 @@
 {
-  "name":"dsh-path-link",
-  "version":"1.0.0",
-  "description":"在 Windows 文件资源管理器中查看回复里的本地路径",
+  "name":"dsh-better",
+  "version":"1.2.1",
+  "description":"跨会话搜索与 Windows 路径跳转",
   "type":"module",
   "private":true,
   "exports":{".":"./index.js","./client":"./client.js"},
@@ -12,7 +12,12 @@
       "@deepseek-ai/dsh-api-gateway",
       "@deepseek-ai/dsh-api-remotes",
       "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-controller",
       "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-workspace",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-layout",
       "@deepseek-ai/dsh-client-ui-settings"
     ]}
   }
